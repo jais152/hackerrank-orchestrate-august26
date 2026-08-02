@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.cache/
+.env
+
+# Environment variables (API Keys)
+.env
+
+# Python cache & virtual environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Output datasets (Optional, if you don't want generated outputs in git)
+# dataset/output.csv
